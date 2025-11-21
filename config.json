@@ -1,0 +1,49 @@
+{
+  "version": "1.0.0",
+  "update_url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/version.json",
+  "encoders": [
+    {
+      "id": "css",
+      "name": "CSS (String Concatenation)",
+      "description": "Splits payload into random chunks and concatenates them",
+      "enabled": true
+    },
+    {
+      "id": "xor",
+      "name": "Encrypt with XOR",
+      "description": "XOR encryption with random key",
+      "enabled": true
+    },
+    {
+      "id": "aes",
+      "name": "Encrypt with AES",
+      "description": "AES-256 encryption (requires cryptography library)",
+      "enabled": true
+    },
+    {
+      "id": "base64",
+      "name": "Encode with Base64",
+      "description": "Simple Base64 encoding",
+      "enabled": true
+    },
+    {
+      "id": "hex",
+      "name": "Encode with Hex",
+      "description": "Hexadecimal encoding",
+      "enabled": true
+    },
+    {
+      "id": "base32",
+      "name": "Encode with Base32",
+      "description": "Base32 encoding",
+      "enabled": true
+    }
+  ],
+  "icons": {
+    "pic": "%SystemRoot%\\system32\\imageres.dll, -70",
+    "pics": "%SystemRoot%\\system32\\imageres.dll, -3",
+    "txt": "%SystemRoot%\\system32\\imageres.dll, -102",
+    "vid": "%SystemRoot%\\system32\\imageres.dll, -194",
+    "fod": "%SystemRoot%\\system32\\imageres.dll, -198"
+  }
+}
